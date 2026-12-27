@@ -1,2 +1,2 @@
-# projet-personnel
-un cite qui va permettre de guider les etudiants etrangers en algerie a leur arrivé dans la ville d'Oran 
+# Oran Student Guide
+Un site qui guide les étudiants étrangers en Algérie à leur arrivée dans la ville d'Oran.
